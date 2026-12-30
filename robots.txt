@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://bintangscholz.github.io/undangan-pernikahan/sitemap.xml
